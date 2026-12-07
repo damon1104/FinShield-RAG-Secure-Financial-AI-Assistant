@@ -120,6 +120,4 @@ python src/audit.py            # OK: Chain intact (N entries)  /  TAMPERED: Line
 - The knowledge base is small, synthetic sample data.
 - The hash chain detects tampering but does not prevent someone with write access from rewriting the whole log; for that, the latest hash would need to be stored somewhere separate (e.g. a database or signed timestamp).
 
-## License
 
-[MIT](LICENSE) © Abhideep Bishui
